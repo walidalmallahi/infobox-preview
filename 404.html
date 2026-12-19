@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Infobox</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <meta name="theme-color" content="#1843B1">
+  <meta name="description" content="نموذج تجريبي قابل للنقر: أفكار الكتب بالعربية والإنجليزية، وقصص التاريخ، ولعبة أسئلة مباشرة. Clickable prototype: book ideas in Arabic and English, history stories and a live quiz game. Sample content.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" href="/infobox-preview/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/infobox-preview/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="/infobox-preview/favicon-192.png" sizes="192x192" type="image/png">
+    <link rel="apple-touch-icon" href="/infobox-preview/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Infobox">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Infobox">
+    <meta property="og:title" content="Infobox · أفكار كبيرة في صناديق صغيرة">
+    <meta property="og:description" content="نموذج تجريبي قابل للنقر: أفكار الكتب بالعربية والإنجليزية، وقصص التاريخ، ولعبة أسئلة مباشرة. Clickable prototype: book ideas in Arabic and English, history stories and a live quiz game. Sample content.">
+    <meta property="og:url" content="https://walidalmallahi.github.io/infobox-preview/">
+    <meta property="og:image" content="https://walidalmallahi.github.io/infobox-preview/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Infobox logo and Sandouq, the Infobox mascot">
+    <meta property="og:locale" content="ar_AE">
+    <meta property="og:locale:alternate" content="en_GB">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Infobox · أفكار كبيرة في صناديق صغيرة">
+    <meta name="twitter:description" content="نموذج تجريبي قابل للنقر: أفكار الكتب بالعربية والإنجليزية، وقصص التاريخ، ولعبة أسئلة مباشرة. Clickable prototype: book ideas in Arabic and English, history stories and a live quiz game. Sample content.">
+    <meta name="twitter:image" content="https://walidalmallahi.github.io/infobox-preview/og-image.jpg">
+    <link rel="preload" href="/infobox-preview/assets/assets/fonts/Lexend-Bold.67030ff0dee934b241bf515dd20adcdc.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="/infobox-preview/assets/assets/fonts/Lexend-ExtraBold.f3e94d25879bb831a86d92385e546a34.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="/infobox-preview/assets/assets/fonts/Lexend-Medium.0854ae0847438d9d417c8f292c1bf1d7.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="/infobox-preview/assets/assets/fonts/Lexend-Regular.27ffb19784b18757caea671ae2532d51.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="/infobox-preview/assets/assets/fonts/Lexend-SemiBold.2c74ce4d49dbe8912cc70f88ff12aefe.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="/infobox-preview/assets/assets/fonts/ReadexPro-Bold.e57eb09306ffe9a3031c9952aaccbd58.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="/infobox-preview/assets/assets/fonts/ReadexPro-Medium.09d2bf4869b20d5ced16ad8eee939d5e.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="/infobox-preview/assets/assets/fonts/ReadexPro-Regular.ae4c9d80c46758cfc0d1e1065792cf74.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="/infobox-preview/assets/assets/fonts/ReadexPro-SemiBold.4da13d0af7c2cf0e126d54f34b91f624.ttf" as="font" type="font/ttf" crossorigin>
+    <style id="boot-style">
+      @font-face { font-family: BootLexend; src: url(/infobox-preview/assets/assets/fonts/Lexend-ExtraBold.f3e94d25879bb831a86d92385e546a34.ttf) format('truetype'); font-weight: 800; font-display: swap; }
+      #boot { position: fixed; inset: 0; z-index: 2147483647; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; background: #F2F5FB; transition: opacity 240ms cubic-bezier(.23,1,.32,1); }
+      #boot.out { opacity: 0; pointer-events: none; }
+      #boot .mark { animation: boot-bob 900ms cubic-bezier(.23,1,.32,1) infinite alternate; }
+      #boot .word { font: 800 32px/1.2 BootLexend, system-ui, -apple-system, "Segoe UI", sans-serif; color: #1843B1; letter-spacing: -0.3px; }
+      #boot .bar { width: 120px; height: 4px; margin-top: 8px; border-radius: 2px; background: #E5EAF4; overflow: hidden; }
+      #boot .bar i { display: block; width: 40%; height: 100%; border-radius: 2px; background: #1843B1; animation: boot-slide 1100ms ease-in-out infinite; }
+      [dir="rtl"] #boot .bar i { animation-name: boot-slide-rtl; }
+      #boot button { margin-top: 8px; font: 600 15px/1.4 system-ui, sans-serif; color: #1843B1; background: none; border: 0; padding: 8px 12px; }
+      @keyframes boot-bob { from { transform: translateY(0); } to { transform: translateY(-6px); } }
+      @keyframes boot-slide { from { transform: translateX(-110%); } to { transform: translateX(260%); } }
+      @keyframes boot-slide-rtl { from { transform: translateX(110%); } to { transform: translateX(-260%); } }
+      @media (prefers-reduced-motion: reduce) { #boot .mark, #boot .bar i { animation: none; } }
+    </style>
+  </head>
+
+  <body>
+  <div id="boot" role="progressbar" aria-label="Infobox"><div class="mark"><svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" aria-hidden="true" viewBox="0 0 32 32"><path d="M5 10.5 L16 4.5 L27 10.5 L16 16.5 Z" fill="#7AA3F9"/><path d="M5 10.5 L16 16.5 L16 29 L5 23 Z" fill="#1843B1"/><path d="M27 10.5 L16 16.5 L16 29 L27 23 Z" fill="#021658"/><circle cx="10.5" cy="15.4" r="1.45" fill="#FFFFFF"/><path d="M9.3 18.2 L11.7 19.5 L11.7 25.4 L9.3 24.1 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round"/></svg></div><div class="word">Infobox</div><div class="bar"><i></i></div></div>
+  <script>setTimeout(function () { var b = document.getElementById('boot'); if (b && !b.classList.contains('out')) { var r = b.querySelector('.bar'); if (r) r.outerHTML = '<button type="button" onclick="location.reload()">إعادة المحاولة · Retry</button>'; } }, 45000);</script>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script src="/infobox-preview/_expo/static/js/web/entry-2a4ca288a53fc8cb3c3299f10291fda8.js" defer></script>
+</body>
+</html>
